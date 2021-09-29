@@ -1,0 +1,1 @@
+The wiki is at https://wiki.wurstclient.net/
