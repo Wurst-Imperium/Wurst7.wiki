@@ -1,1 +1,1 @@
-The wiki is at https://wiki.wurstclient.net/
+The wiki is at https://wurst.wiki/
